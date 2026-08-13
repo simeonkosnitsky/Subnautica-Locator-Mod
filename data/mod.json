@@ -1,0 +1,13 @@
+{
+  "Id": "Locator",
+  "DisplayName": "Locator",
+  "Author": "Simeon",
+  "Version": "1.0.0",
+  "Enable": true,
+  "Game": "Subnautica",
+  "AssemblyName": "Locator.dll",
+  "LoadBefore": [ "ReikaKalseki.DIAlterra" ],
+  "VersionDependencies": {
+    "SMLHelper": "2.15.0"
+  }
+}
