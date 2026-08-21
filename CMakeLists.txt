@@ -37,6 +37,7 @@ set(PROJECT_SOURCES
     "Protobuf_SaveShield_Patch.cs"
     "Protobuf_Serialize_Spy_Patch.cs"
     "LocalizationManager.cs"
+    "NoteColorCycle.cs"
 )
 
 # 3. Translate relative file paths into <Compile Include="..." /> tags

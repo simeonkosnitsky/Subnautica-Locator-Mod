@@ -40,6 +40,9 @@ namespace Locator
         [Toggle(LabelLanguageId = "Locator.Cfg.EnableMuteSeaToSeaDIAlterraWarnings", Id = "Locator:MuteDIAlterraAssemblyWarningPatch")]
         public bool MuteDIAlterraAssemblyWarningPatch = true;
 
+        [Toggle(LabelLanguageId = "Locator.Cfg.EnableExtendSubnauticaMapBounds", TooltipLanguageId = "Locator.Cfg.EnableExtendSubnauticaMapBoundsTooltip", Id = "Locator:EnableExtendSubnauticaMapBounds")]
+        public bool EnableExtendSubnauticaMapBounds = true;
+
         [Toggle(LabelLanguageId = "Locator.Cfg.EnableDebugTools", TooltipLanguageId = "Locator.Cfg.EnableDebugToolsTooltip", Id = "Locator:EnableDebugTools")]
         public bool EnableDebugTools = true;
 
@@ -59,6 +62,8 @@ namespace Locator
         public string LastSelectedSearchType;
 
         public List<string> SavedSearchTypes;
+
+        public Dictionary<string, int> NoteColors;
     }
 
     public static class LocatorConfigConstants
@@ -106,6 +111,7 @@ namespace Locator
                 id == "Locator:PreventMonitorLauncherCrashPatch" ||
                 id == "Locator:PreventEntitySpawnerCrashPatch" ||
                 id == "Locator:MuteDIAlterraAssemblyWarningPatch" ||
+                id == "Locator:EnableExtendSubnauticaMapBounds" ||
                 id == "Locator:EnableDebugTools" ||
                 id == "Locator:EnableMoraleSystemFixPatch")
             {
