@@ -51,6 +51,8 @@
 	"Locator.Cfg.EnableSMLHelperNoPrefabFoundFix": "Enable SMLHelper No Prefab Found Fix",
 	"Locator.Cfg.EnableSMLHelperNoPrefabFoundFixTooltip": "Prevent SMLHelper entity spawner from crashing when no prefab is found",
 	"Locator.Cfg.EnableMuteSeaToSeaDIAlterraWarnings": "Enable Mute SeaToSea DIAlterra Warnings",
+	"Locator.Cfg.EnableExtendSubnauticaMapBounds": "Extend map size and capabilities in SubnauticaMap (SeaToSea)",
+	"Locator.Cfg.EnableExtendSubnauticaMapBoundsTooltip": "Extends the map size to ~12 km and allows you to change the color of map notes with Ctrl + RMB",
 	"Locator.Cfg.EnableDebugTools": "Enable Debug Tools",
 	"Locator.Cfg.EnableDebugToolsTooltip": "Use F4 / Shift+F4 to check and clean 0,0,0 Garbage Anomaly",
 	"Locator.Cfg.EnableMoraleFixedValuePatch": "Enable SeaToSea Fixed Morale Value Patch",

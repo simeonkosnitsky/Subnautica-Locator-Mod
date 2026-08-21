@@ -11,6 +11,7 @@ This project provides Locator feature to Subnautica (v65786 or newer) as QModMan
 	- Sea to Sea mod: MoraleSystem Crash Fix
 	- Sea to Sea mod: Mute DIAlterra Warnings
 	- **Sea to Sea mod: Morale Fixed Value Patch**
+	- **For Sea to Sea mod: Extend map size and and allows you to change the color of map notes with Ctrl + RMB in SubnauticaMap**
 	- Repair Propeller Hand Fix
 	- QuickSlotsPlus Crash Fix
 	- SubnauticaMap Crash Fix

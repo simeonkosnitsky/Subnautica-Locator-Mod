@@ -120,6 +120,15 @@ namespace Locator
                     ManualPatch(typeof(PreventEntitySpawnerCrashPatch), mainHarmony);
                 }
 
+                if (Config.EnableExtendSubnauticaMapBounds)
+                {
+                    ManualPatch(typeof(ExtendSubnauticaMapBoundsRunPatch), mainHarmony);
+                    ManualPatch(typeof(ExtendSubnauticaMapBoundsZoomPatch), mainHarmony);
+                    ManualPatch(typeof(ExtendSubnauticaMapBoundsAlignPatch), mainHarmony);
+                    ManualPatch(typeof(ExtendSubnauticaMapBoundsUpdatePatch), mainHarmony);
+                    ManualPatch(typeof(NoteColorCycleCreatePatch), mainHarmony);
+                }
+
                 if (Config.EnableDebugTools)
                 {
                     //mainHarmony.CreateClassProcessor(typeof(PreventDragonIndustriesDuplicationPatch)).Patch();
